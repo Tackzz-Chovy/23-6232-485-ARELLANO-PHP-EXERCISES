@@ -12,7 +12,7 @@
       --link-bg: #f0f6ff;
       --link-hover-bg: #007bff;
       --link-hover-text: white;
-      --bg-image: url('sunrise.jpg'); /* Light mode default */
+      --bg-image: url('day.jpg'); /* Light mode default */
     }
 
     body.dark-mode {
@@ -22,7 +22,7 @@
       --link-bg: #3e3e5e;
       --link-hover-bg: #5555aa;
       --link-hover-text: #ffffff;
-      --bg-image: url('moon.jpg'); /* Dark mode background */
+      --bg-image: url('dark.png'); /* Dark mode background */
     }
 
     body {
